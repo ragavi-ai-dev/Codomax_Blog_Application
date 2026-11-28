@@ -1,0 +1,332 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    color: #222;
+}
+
+.navbar {
+    background: #252b48;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffca70;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #ffca70;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #252b48, #6655a5);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffca70;
+    color: #252b48;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.blogs {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.blogs h2 {
+    margin-bottom: 35px;
+}
+
+.blog-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.blog-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.blog-card h3 {
+    margin-bottom: 15px;
+    color: #252b48;
+}
+
+.blog-card p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.blog-card a {
+    color: #6655a5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    background: #252b48;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+
+/* Login and Register Pages */
+
+.auth-section {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: #f5f6fa;
+}
+
+.auth-card {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.auth-card h1 {
+    text-align: center;
+    color: #252b48;
+    margin-bottom: 10px;
+}
+
+.auth-card > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.auth-card label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background: #252b48;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.auth-btn:hover {
+    background: #6655a5;
+}
+
+.auth-link {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.auth-link a,
+.back-link {
+    color: #6655a5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Dashboard Page */
+
+.dashboard {
+    min-height: 85vh;
+    padding: 50px 8%;
+}
+
+.dashboard-welcome {
+    background: linear-gradient(135deg, #252b48, #6655a5);
+    color: white;
+    padding: 50px 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.dashboard-welcome h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.dashboard-welcome p {
+    margin-bottom: 25px;
+}
+
+.my-blogs {
+    margin-top: 50px;
+}
+
+.my-blogs h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.blog-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.edit-btn,
+.delete-btn {
+    padding: 9px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+.edit-btn {
+    background: #6655a5;
+}
+
+.delete-btn {
+    background: #d9534f;
+}
+
+.edit-btn:hover {
+    background: #4b3d80;
+}
+
+.delete-btn:hover {
+    background: #b52b27;
+}
+
+@media (max-width: 600px) {
+    .dashboard {
+        padding: 30px 5%;
+    }
+
+    .dashboard-welcome h1 {
+        font-size: 25px;
+    }
+}
+
+/* Create Blog Page */
+
+.create-card {
+    max-width: 650px;
+}
+
+.create-card select,
+.create-card textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.create-card textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.create-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.create-actions .auth-btn {
+    flex: 1;
+}
+
+.cancel-btn {
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #eeeeee;
+    color: #252b48;
+    border-radius: 6px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+}
+
+.cancel-btn:hover {
+    background: #dddddd;
+}

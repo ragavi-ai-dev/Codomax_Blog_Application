@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogSpace - Create Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">BlogSpace</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="auth-section">
+        <div class="auth-card create-card">
+
+            <h1>Create New Blog</h1>
+            <p>Share your thoughts with the world!</p>
+
+            <form id="blogForm">
+
+                <label>Blog Title</label>
+                <input type="text" id="blogTitle"
+                       placeholder="Enter blog title" required>
+
+                <label>Category</label>
+                <select id="blogCategory" required>
+                    <option value="">Select Category</option>
+                    <option>Technology</option>
+                    <option>Education</option>
+                    <option>Artificial Intelligence</option>
+                    <option>Lifestyle</option>
+                    <option>Travel</option>
+                </select>
+
+                <label>Blog Content</label>
+                <textarea id="blogContent"
+                          placeholder="Write your blog here..."
+                          rows="7" required></textarea>
+
+                <div class="create-actions">
+                    <button type="submit" class="auth-btn">
+                        Publish Blog
+                    </button>
+
+                    <a href="dashboard.html" class="cancel-btn">
+                        Cancel
+                    </a>
+                </div>
+
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
